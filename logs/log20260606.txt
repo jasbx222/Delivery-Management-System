@@ -1,0 +1,1277 @@
+2026-06-06 13:05:06.102 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 13:05:07.299 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 13:05:07.501 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 13:05:07.621 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 13:05:07.671 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 13:05:07.682 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 13:05:07.683 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 13:05:07.683 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 13:05:07.702 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 13:05:07.702 +03:00 [INF] Hosting environment: Development
+2026-06-06 13:05:07.702 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 13:05:07.925 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e successfully announced in 222.7718 ms
+2026-06-06 13:05:07.929 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 13:05:07.954 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e all the dispatchers started
+2026-06-06 13:05:16.259 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 13:05:16.440 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 182.4983ms
+2026-06-06 13:05:16.542 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 13:05:16.549 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 9.2136ms
+2026-06-06 13:05:16.898 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 13:05:17.108 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 209.6572ms
+2026-06-06 13:05:22.684 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:05:22.689 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 13:05:22.758 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:05:22.783 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:05:22.788 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 1.7838ms
+2026-06-06 13:05:22.789 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:05:22.790 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.InvalidOperationException: Unable to resolve service for type 'Delivery_Management_System.Interface.Admin.V1.Customer.ICustomer' while attempting to activate 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController'.
+   at Microsoft.Extensions.DependencyInjection.ActivatorUtilities.ThrowHelperUnableToResolveService(Type type, Type requiredBy)
+   at lambda_method12(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-06 13:05:22.805 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 500 null text/plain; charset=utf-8 120.9031ms
+2026-06-06 13:06:50.116 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e caught stopping signal...
+2026-06-06 13:06:50.118 +03:00 [INF] Application is shutting down...
+2026-06-06 13:06:50.635 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e caught stopped signal...
+2026-06-06 13:06:50.681 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e All dispatchers stopped
+2026-06-06 13:06:50.693 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e successfully reported itself as stopped in 10.4443 ms
+2026-06-06 13:06:50.693 +03:00 [INF] Server desktop-jt59vo4:27092:d5b4a86e has been stopped in total 575.5582 ms
+2026-06-06 13:07:02.727 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 13:07:03.638 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 13:07:03.817 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 13:07:03.891 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 13:07:03.944 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 13:07:03.953 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 13:07:03.954 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 13:07:03.954 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 13:07:03.968 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 13:07:03.968 +03:00 [INF] Hosting environment: Development
+2026-06-06 13:07:03.968 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 13:07:04.113 +03:00 [INF] Server desktop-jt59vo4:24616:25a09d03 successfully announced in 142.654 ms
+2026-06-06 13:07:04.116 +03:00 [INF] Server desktop-jt59vo4:24616:25a09d03 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 13:07:04.130 +03:00 [INF] Server desktop-jt59vo4:24616:25a09d03 all the dispatchers started
+2026-06-06 13:07:16.498 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 13:07:16.606 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 106.4459ms
+2026-06-06 13:07:16.653 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 13:07:16.660 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 14.9018ms
+2026-06-06 13:07:16.788 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 13:07:16.929 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 140.8436ms
+2026-06-06 13:07:25.568 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:07:25.575 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 13:07:25.617 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:07:25.634 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:07:25.811 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 172.5024ms
+2026-06-06 13:07:25.811 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:07:25.812 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.MissingMethodException: Method not found: 'Void AutoMapper.MapperConfiguration..ctor(AutoMapper.MapperConfigurationExpression)'.
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions.<>c.<AddAutoMapperClasses>b__12_2(IServiceProvider sp)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions.<>c.<AddAutoMapperClasses>b__12_2(IServiceProvider sp)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.CreateServiceAccessor(ServiceIdentifier serviceIdentifier)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at Microsoft.Extensions.DependencyInjection.ServiceProviderServiceExtensions.GetRequiredService[T](IServiceProvider provider)
+   at Microsoft.Extensions.DependencyInjection.ServiceCollectionExtensions.<>c.<AddAutoMapperClasses>b__12_3(IServiceProvider sp)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSiteMain(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitCache(ServiceCallSite callSite, RuntimeResolverContext context, ServiceProviderEngineScope serviceProviderEngine, RuntimeResolverLock lockType)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.VisitScopeCache(ServiceCallSite callSite, RuntimeResolverContext context)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteVisitor`2.VisitCallSite(ServiceCallSite callSite, TArgument argument)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.CallSiteRuntimeResolver.Resolve(ServiceCallSite callSite, ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.DynamicServiceProviderEngine.<>c__DisplayClass2_0.<RealizeService>b__0(ServiceProviderEngineScope scope)
+   at Microsoft.Extensions.DependencyInjection.ServiceProvider.GetService(ServiceIdentifier serviceIdentifier, ServiceProviderEngineScope serviceProviderEngineScope)
+   at Microsoft.Extensions.DependencyInjection.ServiceLookup.ServiceProviderEngineScope.GetService(Type serviceType)
+   at lambda_method12(Closure, IServiceProvider, Object[])
+   at Microsoft.AspNetCore.Mvc.Controllers.ControllerFactoryProvider.<>c__DisplayClass6_0.<CreateControllerFactory>g__CreateController|0(ControllerContext controllerContext)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-06 13:07:25.825 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 500 null text/plain; charset=utf-8 256.7154ms
+2026-06-06 13:08:43.758 +03:00 [INF] Server desktop-jt59vo4:24616:25a09d03 caught stopping signal...
+2026-06-06 13:08:43.760 +03:00 [INF] Application is shutting down...
+2026-06-06 13:08:43.970 +03:00 [INF] Server desktop-jt59vo4:24616:25a09d03 All dispatchers stopped
+2026-06-06 13:08:43.975 +03:00 [INF] Server desktop-jt59vo4:24616:25a09d03 successfully reported itself as stopped in 3.3743 ms
+2026-06-06 13:08:43.975 +03:00 [INF] Server desktop-jt59vo4:24616:25a09d03 has been stopped in total 215.2984 ms
+2026-06-06 13:09:17.689 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 13:09:18.674 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 13:09:18.917 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 13:09:19.001 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 13:09:19.079 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 13:09:19.094 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 13:09:19.095 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 13:09:19.095 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 13:09:19.116 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 13:09:19.116 +03:00 [INF] Hosting environment: Development
+2026-06-06 13:09:19.116 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 13:09:19.330 +03:00 [INF] Server desktop-jt59vo4:14028:131d8696 successfully announced in 212.8843 ms
+2026-06-06 13:09:19.334 +03:00 [INF] Server desktop-jt59vo4:14028:131d8696 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 13:09:19.361 +03:00 [INF] Server desktop-jt59vo4:14028:131d8696 all the dispatchers started
+2026-06-06 13:09:21.021 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 13:09:21.212 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 192.0253ms
+2026-06-06 13:09:21.242 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 13:09:21.250 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 8.7923ms
+2026-06-06 13:09:21.448 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 13:09:21.644 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 196.0039ms
+2026-06-06 13:09:24.707 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:09:24.713 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 13:09:24.788 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:09:24.811 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:09:26.654 +03:00 [ERR] Failed executing DbCommand (13ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:09:26.680 +03:00 [ERR] An exception occurred while iterating over the results of a query for context type 'Delivery_Management_System.DataBase.DataContext'.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Email'.
+Invalid column name 'Address'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:ce283d78-11d0-4f87-b2f0-4c8544cd8ee0
+Error Number:207,State:1,Class:16
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Email'.
+Invalid column name 'Address'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+ClientConnectionId:ce283d78-11d0-4f87-b2f0-4c8544cd8ee0
+Error Number:207,State:1,Class:16
+2026-06-06 13:09:26.687 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 1870.226ms
+2026-06-06 13:09:26.688 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:09:26.688 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+Microsoft.Data.SqlClient.SqlException (0x80131904): Invalid column name 'Email'.
+Invalid column name 'Address'.
+   at Microsoft.Data.SqlClient.SqlConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.SqlInternalConnection.OnError(SqlException exception, Boolean breakConnection, Action`1 wrapCloseInAction)
+   at Microsoft.Data.SqlClient.TdsParser.ThrowExceptionAndWarning(TdsParserStateObject stateObj, SqlCommand command, Boolean callerHasConnectionLock, Boolean asyncClose)
+   at Microsoft.Data.SqlClient.TdsParser.TryRun(RunBehavior runBehavior, SqlCommand cmdHandler, SqlDataReader dataStream, BulkCopySimpleResultSet bulkCopyHandler, TdsParserStateObject stateObj, Boolean& dataReady)
+   at Microsoft.Data.SqlClient.SqlDataReader.TryConsumeMetaData()
+   at Microsoft.Data.SqlClient.SqlDataReader.get_MetaData()
+   at Microsoft.Data.SqlClient.SqlCommand.FinishExecuteReader(SqlDataReader ds, RunBehavior runBehavior, String resetOptionsString, Boolean isInternal, Boolean forDescribeParameterEncryption, Boolean shouldCacheForAlwaysEncrypted)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReaderTds(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, Boolean isAsync, Int32 timeout, Task& task, Boolean asyncWrite, Boolean inRetry, SqlDataReader ds, Boolean describeParameterEncryptionRequest)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, TaskCompletionSource`1 completion, Int32 timeout, Task& task, Boolean& usedCache, Boolean asyncWrite, Boolean inRetry, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.RunExecuteReader(CommandBehavior cmdBehavior, RunBehavior runBehavior, Boolean returnStream, String method)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteReader(CommandBehavior behavior)
+   at Microsoft.Data.SqlClient.SqlCommand.ExecuteDbDataReader(CommandBehavior behavior)
+   at Microsoft.EntityFrameworkCore.Storage.RelationalCommand.ExecuteReader(RelationalCommandParameterObject parameterObject)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.InitializeReader(Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.<>c.<MoveNext>b__21_0(DbContext _, Enumerator enumerator)
+   at Microsoft.EntityFrameworkCore.SqlServer.Storage.Internal.SqlServerExecutionStrategy.Execute[TState,TResult](TState state, Func`3 operation, Func`3 verifySucceeded)
+   at Microsoft.EntityFrameworkCore.Query.Internal.SingleQueryingEnumerable`1.Enumerator.MoveNext()
+   at System.Collections.Generic.List`1..ctor(IEnumerable`1 collection)
+   at System.Linq.Enumerable.ToList[TSource](IEnumerable`1 source)
+   at Delivery_Management_System.Repository.Admin.V1.Customer.CustomerRepository.GetAllCustomersAsync[T]() in C:\Users\user\Delivery-Management-System\Repository\Admin\V1\Customer\CustomerRepository.cs:line 21
+   at Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers() in C:\Users\user\Delivery-Management-System\Controller\Admin\V1\Customer\CustomerController.cs:line 30
+   at lambda_method8(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+ClientConnectionId:ce283d78-11d0-4f87-b2f0-4c8544cd8ee0
+Error Number:207,State:1,Class:16
+2026-06-06 13:09:26.723 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 500 null text/plain; charset=utf-8 2016.0907ms
+2026-06-06 13:09:34.157 +03:00 [INF] Server desktop-jt59vo4:14028:131d8696 caught stopping signal...
+2026-06-06 13:09:34.161 +03:00 [INF] Application is shutting down...
+2026-06-06 13:09:34.509 +03:00 [INF] Server desktop-jt59vo4:14028:131d8696 All dispatchers stopped
+2026-06-06 13:09:34.515 +03:00 [INF] Server desktop-jt59vo4:14028:131d8696 successfully reported itself as stopped in 3.6936 ms
+2026-06-06 13:09:34.516 +03:00 [INF] Server desktop-jt59vo4:14028:131d8696 has been stopped in total 355.3189 ms
+2026-06-06 13:10:21.419 +03:00 [INF] Executed DbCommand (15ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-06-06 13:10:21.451 +03:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-06-06 13:10:21.471 +03:00 [INF] Executed DbCommand (18ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-06-06 13:10:21.535 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-06-06 13:10:21.542 +03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-06-06 13:10:21.543 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-06-06 13:10:21.552 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-06-06 13:10:21.561 +03:00 [INF] Applying migration '20260606101003_AddColumToCustomer'.
+2026-06-06 13:10:21.597 +03:00 [INF] Executed DbCommand (20ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Customers] ADD [Address] nvarchar(max) NOT NULL DEFAULT N'';
+2026-06-06 13:10:21.598 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Customers] ADD [Email] nvarchar(max) NOT NULL DEFAULT N'';
+2026-06-06 13:10:21.602 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260606101003_AddColumToCustomer', N'10.0.8');
+2026-06-06 13:10:21.606 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2026-06-06 13:10:31.726 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 13:10:32.300 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 13:10:32.440 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 13:10:32.500 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 13:10:32.540 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 13:10:32.548 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 13:10:32.549 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 13:10:32.549 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 13:10:32.562 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 13:10:32.562 +03:00 [INF] Hosting environment: Development
+2026-06-06 13:10:32.562 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 13:10:32.685 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e successfully announced in 122.2468 ms
+2026-06-06 13:10:32.688 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 13:10:32.703 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e all the dispatchers started
+2026-06-06 13:10:39.938 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:10:40.007 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 13:10:40.057 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:10:40.085 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:10:42.263 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:10:42.283 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:10:42.364 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 2272.9156ms
+2026-06-06 13:10:42.365 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:10:42.382 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 2444.9703ms
+2026-06-06 13:10:50.839 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/customers - application/json 87
+2026-06-06 13:10:50.848 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:10:50.863 +03:00 [INF] Route matched with {action = "CreateCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] CreateCustomer(Delivery_Management_System.dto.CreateCustomerdto) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:10:51.157 +03:00 [INF] Executed DbCommand (10ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Customers] ([Address], [Email], [Name], [Phone])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-06-06 13:10:51.209 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:10:51.237 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System) in 373.1895ms
+2026-06-06 13:10:51.238 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:10:51.239 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/customers - 201 null application/json; charset=utf-8 400.3683ms
+2026-06-06 13:10:54.966 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:10:54.976 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:10:54.976 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:10:55.135 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:10:55.146 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:10:55.147 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 170.4182ms
+2026-06-06 13:10:55.147 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:10:55.147 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 181.1209ms
+2026-06-06 13:11:00.548 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/customers - application/json 87
+2026-06-06 13:11:00.548 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:00.549 +03:00 [INF] Route matched with {action = "CreateCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] CreateCustomer(Delivery_Management_System.dto.CreateCustomerdto) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:00.567 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Customers] ([Address], [Email], [Name], [Phone])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-06-06 13:11:00.568 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:00.569 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System) in 20.3895ms
+2026-06-06 13:11:00.569 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:00.570 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/customers - 201 null application/json; charset=utf-8 21.6382ms
+2026-06-06 13:11:01.181 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/customers - application/json 87
+2026-06-06 13:11:01.181 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:01.181 +03:00 [INF] Route matched with {action = "CreateCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] CreateCustomer(Delivery_Management_System.dto.CreateCustomerdto) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:01.188 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Customers] ([Address], [Email], [Name], [Phone])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-06-06 13:11:01.189 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:01.189 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System) in 8.2016ms
+2026-06-06 13:11:01.189 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:01.190 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/customers - 201 null application/json; charset=utf-8 9.2083ms
+2026-06-06 13:11:01.641 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/customers - application/json 87
+2026-06-06 13:11:01.642 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:01.642 +03:00 [INF] Route matched with {action = "CreateCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] CreateCustomer(Delivery_Management_System.dto.CreateCustomerdto) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:01.654 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Customers] ([Address], [Email], [Name], [Phone])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-06-06 13:11:01.654 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:01.655 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System) in 12.4822ms
+2026-06-06 13:11:01.655 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:01.655 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/customers - 201 null application/json; charset=utf-8 13.8182ms
+2026-06-06 13:11:02.158 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/customers - application/json 87
+2026-06-06 13:11:02.158 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:02.158 +03:00 [INF] Route matched with {action = "CreateCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] CreateCustomer(Delivery_Management_System.dto.CreateCustomerdto) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:02.166 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Customers] ([Address], [Email], [Name], [Phone])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-06-06 13:11:02.167 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:02.168 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System) in 9.7958ms
+2026-06-06 13:11:02.168 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:02.168 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/customers - 201 null application/json; charset=utf-8 10.5782ms
+2026-06-06 13:11:02.621 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/customers - application/json 87
+2026-06-06 13:11:02.621 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:02.621 +03:00 [INF] Route matched with {action = "CreateCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] CreateCustomer(Delivery_Management_System.dto.CreateCustomerdto) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:02.629 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Customers] ([Address], [Email], [Name], [Phone])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3);
+2026-06-06 13:11:02.631 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:02.636 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System) in 15.2242ms
+2026-06-06 13:11:02.636 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.CreateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:02.637 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/customers - 201 null application/json; charset=utf-8 16.1783ms
+2026-06-06 13:11:04.663 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:11:04.664 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:11:04.664 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:04.671 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:11:04.672 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:11:04.673 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 8.5806ms
+2026-06-06 13:11:04.673 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:11:04.673 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 9.6178ms
+2026-06-06 13:11:16.741 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:11:16.741 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:11:16.751 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:16.829 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:11:16.831 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:16.831 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 80.2203ms
+2026-06-06 13:11:16.831 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:11:16.831 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 90.9532ms
+2026-06-06 13:11:41.958 +03:00 [INF] Request starting HTTP/1.1 PUT http://localhost:5212/api/v1/customers/1 - application/json 103
+2026-06-06 13:11:41.958 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.UpdateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:41.965 +03:00 [INF] Route matched with {action = "UpdateCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] UpdateCustomer(Int32, Delivery_Management_System.dto.UpdateCustomerdto) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:41.977 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:11:41.984 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@p4='?' (DbType = Int32), @p0='?' (Size = 4000), @p1='?' (Size = 4000), @p2='?' (Size = 4000), @p3='?' (Size = 4000)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+UPDATE [Customers] SET [Address] = @p0, [Email] = @p1, [Name] = @p2, [Phone] = @p3
+OUTPUT 1
+WHERE [Id] = @p4;
+2026-06-06 13:11:41.985 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:41.985 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.UpdateCustomer (Delivery-Management-System) in 19.3196ms
+2026-06-06 13:11:41.985 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.UpdateCustomer (Delivery-Management-System)'
+2026-06-06 13:11:41.985 +03:00 [INF] Request finished HTTP/1.1 PUT http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 27.3849ms
+2026-06-06 13:11:50.414 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:11:50.414 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:11:50.414 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:50.416 +03:00 [INF] Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:11:50.416 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:50.417 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 2.3224ms
+2026-06-06 13:11:50.417 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:11:50.417 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 2.9184ms
+2026-06-06 13:11:59.697 +03:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5212/api/v1/customers/2 - null null
+2026-06-06 13:11:59.698 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.DeleteCustomer (Delivery-Management-System)'
+2026-06-06 13:11:59.709 +03:00 [INF] Route matched with {action = "DeleteCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Boolean]] DeleteCustomer(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:11:59.712 +03:00 [INF] Executed DbCommand (0ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:11:59.724 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+DELETE FROM [Customers]
+OUTPUT 1
+WHERE [Id] = @p0;
+2026-06-06 13:11:59.727 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:11:59.727 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.DeleteCustomer (Delivery-Management-System) in 17.8851ms
+2026-06-06 13:11:59.727 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.DeleteCustomer (Delivery-Management-System)'
+2026-06-06 13:11:59.727 +03:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5212/api/v1/customers/2 - 200 null application/json; charset=utf-8 29.6919ms
+2026-06-06 13:12:07.615 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/2 - null null
+2026-06-06 13:12:07.615 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:12:07.615 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:12:07.617 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:12:07.619 +03:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-06-06 13:12:07.641 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 26.1232ms
+2026-06-06 13:12:07.641 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:12:07.642 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/2 - 404 null application/problem+json; charset=utf-8 26.7422ms
+2026-06-06 13:12:17.567 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e caught stopping signal...
+2026-06-06 13:12:17.568 +03:00 [INF] Application is shutting down...
+2026-06-06 13:12:18.084 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e caught stopped signal...
+2026-06-06 13:12:18.524 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e All dispatchers stopped
+2026-06-06 13:12:18.528 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e successfully reported itself as stopped in 2.8206 ms
+2026-06-06 13:12:18.528 +03:00 [INF] Server desktop-jt59vo4:12140:4e024e2e has been stopped in total 959.7222 ms
+2026-06-06 13:23:57.076 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 13:24:00.837 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 13:24:01.239 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 13:24:01.362 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 13:24:01.465 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 13:24:01.489 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 13:24:01.490 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 13:24:01.490 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 13:24:01.523 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 13:24:01.523 +03:00 [INF] Hosting environment: Development
+2026-06-06 13:24:01.523 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 13:24:01.827 +03:00 [INF] Server desktop-jt59vo4:22792:bca87b31 successfully announced in 303.3789 ms
+2026-06-06 13:24:01.842 +03:00 [INF] Server desktop-jt59vo4:22792:bca87b31 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 13:24:01.977 +03:00 [INF] Server desktop-jt59vo4:22792:bca87b31 all the dispatchers started
+2026-06-06 13:24:10.145 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 13:24:10.174 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 28.1065ms
+2026-06-06 13:24:13.424 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 13:24:14.034 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 604.3059ms
+2026-06-06 13:25:10.145 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:25:10.168 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 13:25:10.219 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:25:10.260 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:25:12.034 +03:00 [INF] Executed DbCommand (16ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:25:12.087 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:25:12.096 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 1832.2359ms
+2026-06-06 13:25:12.097 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:25:12.106 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 1960.5705ms
+2026-06-06 13:26:14.612 +03:00 [INF] Server desktop-jt59vo4:22792:bca87b31 caught stopping signal...
+2026-06-06 13:26:14.614 +03:00 [INF] Application is shutting down...
+2026-06-06 13:26:14.856 +03:00 [INF] Server desktop-jt59vo4:22792:bca87b31 All dispatchers stopped
+2026-06-06 13:26:14.868 +03:00 [INF] Server desktop-jt59vo4:22792:bca87b31 successfully reported itself as stopped in 8.1022 ms
+2026-06-06 13:26:14.868 +03:00 [INF] Server desktop-jt59vo4:22792:bca87b31 has been stopped in total 254.8828 ms
+2026-06-06 13:26:30.051 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 13:26:30.786 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 13:26:30.938 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 13:26:31.003 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 13:26:31.050 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 13:26:31.059 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 13:26:31.059 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 13:26:31.059 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 13:26:31.074 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 13:26:31.075 +03:00 [INF] Hosting environment: Development
+2026-06-06 13:26:31.075 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 13:26:31.233 +03:00 [INF] Server desktop-jt59vo4:1408:05b9197b successfully announced in 159.7056 ms
+2026-06-06 13:26:31.237 +03:00 [INF] Server desktop-jt59vo4:1408:05b9197b is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 13:26:31.250 +03:00 [INF] Server desktop-jt59vo4:1408:05b9197b all the dispatchers started
+2026-06-06 13:27:52.358 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:27:52.453 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 13:27:52.528 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:27:52.587 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:27:53.673 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:27:53.739 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 1141.9151ms
+2026-06-06 13:27:53.740 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:27:53.748 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 1391.4705ms
+2026-06-06 13:31:08.675 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:31:08.685 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:31:08.685 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:31:09.790 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:31:09.816 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:31:09.817 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 1131.7875ms
+2026-06-06 13:31:09.817 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:31:09.826 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 1150.7725ms
+2026-06-06 13:31:49.629 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:31:49.635 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:31:49.635 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:31:49.664 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:31:49.665 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:31:49.665 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 29.8306ms
+2026-06-06 13:31:49.665 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:31:49.666 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 37.0706ms
+2026-06-06 13:34:12.877 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:34:12.878 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:34:12.878 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:34:12.999 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:34:12.999 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:34:12.999 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 121.5103ms
+2026-06-06 13:34:13.000 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:34:13.000 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 123.1281ms
+2026-06-06 13:40:17.915 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:17.916 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:17.916 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:17.922 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:40:17.923 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:17.923 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 7.1025ms
+2026-06-06 13:40:17.923 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:17.923 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 7.9867ms
+2026-06-06 13:40:24.884 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:24.885 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:24.885 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:24.892 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:40:24.894 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:24.895 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 9.9146ms
+2026-06-06 13:40:24.895 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:24.896 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 11.4187ms
+2026-06-06 13:40:42.063 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:42.064 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:42.064 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:42.068 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:42.068 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 4.557ms
+2026-06-06 13:40:42.069 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:42.069 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 5.9176ms
+2026-06-06 13:40:42.615 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:42.615 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:42.615 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:42.617 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:42.618 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 2.0702ms
+2026-06-06 13:40:42.618 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:42.618 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 3.1399ms
+2026-06-06 13:40:43.004 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:43.004 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.004 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:43.007 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:43.007 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 2.8073ms
+2026-06-06 13:40:43.007 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.008 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 3.801ms
+2026-06-06 13:40:43.348 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:43.348 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.348 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:43.354 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:43.355 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 6.0593ms
+2026-06-06 13:40:43.355 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.355 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 7.0477ms
+2026-06-06 13:40:43.509 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:43.510 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.510 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:43.514 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:43.514 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 3.6407ms
+2026-06-06 13:40:43.514 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.514 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 5.1007ms
+2026-06-06 13:40:43.688 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:43.688 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.689 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:43.691 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:43.691 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 2.2591ms
+2026-06-06 13:40:43.691 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.691 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 3.1912ms
+2026-06-06 13:40:43.843 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:43.843 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.844 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:43.846 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:43.847 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 2.5871ms
+2026-06-06 13:40:43.847 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:43.847 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 3.8828ms
+2026-06-06 13:40:49.295 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:40:49.295 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:49.295 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:40:49.300 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:40:49.300 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:40:49.300 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 5.0132ms
+2026-06-06 13:40:49.300 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:40:49.301 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 5.5371ms
+2026-06-06 13:42:09.284 +03:00 [INF] Server desktop-jt59vo4:1408:05b9197b caught stopping signal...
+2026-06-06 13:42:09.285 +03:00 [INF] Application is shutting down...
+2026-06-06 13:42:09.565 +03:00 [INF] Server desktop-jt59vo4:1408:05b9197b All dispatchers stopped
+2026-06-06 13:42:09.572 +03:00 [INF] Server desktop-jt59vo4:1408:05b9197b successfully reported itself as stopped in 5.7328 ms
+2026-06-06 13:42:09.572 +03:00 [INF] Server desktop-jt59vo4:1408:05b9197b has been stopped in total 287.6073 ms
+2026-06-06 13:42:24.196 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 13:42:24.935 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 13:42:25.110 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 13:42:25.180 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 13:42:25.238 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 13:42:25.250 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 13:42:25.251 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 13:42:25.251 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 13:42:25.272 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 13:42:25.272 +03:00 [INF] Hosting environment: Development
+2026-06-06 13:42:25.272 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 13:42:25.460 +03:00 [INF] Server desktop-jt59vo4:23172:0dc8f501 successfully announced in 187.5434 ms
+2026-06-06 13:42:25.463 +03:00 [INF] Server desktop-jt59vo4:23172:0dc8f501 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 13:42:25.476 +03:00 [INF] Server desktop-jt59vo4:23172:0dc8f501 all the dispatchers started
+2026-06-06 13:42:27.485 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:42:27.534 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 13:42:27.568 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:42:27.590 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:42:28.018 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:42:28.036 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 441.0918ms
+2026-06-06 13:42:28.036 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:42:28.040 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 555.6213ms
+2026-06-06 13:42:37.678 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:42:37.686 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:42:37.703 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:42:38.840 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:42:38.906 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:42:38.907 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 1203.6373ms
+2026-06-06 13:42:38.907 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:42:38.913 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 1235.3633ms
+2026-06-06 13:43:14.602 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:43:14.606 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:43:14.606 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:43:14.611 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:43:14.612 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 5.6243ms
+2026-06-06 13:43:14.612 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:43:14.612 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 10.0143ms
+2026-06-06 13:43:29.195 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:43:29.195 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:43:29.195 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:43:29.199 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:43:29.199 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 4.0684ms
+2026-06-06 13:43:29.199 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:43:29.199 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 4.7386ms
+2026-06-06 13:43:55.605 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:43:55.606 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:43:55.606 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:43:55.643 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:43:55.645 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:43:55.645 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 39.358ms
+2026-06-06 13:43:55.645 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:43:55.645 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 40.4197ms
+2026-06-06 13:44:02.236 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:02.237 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:02.237 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:02.243 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:02.244 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 6.5965ms
+2026-06-06 13:44:02.244 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:02.244 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 8.6004ms
+2026-06-06 13:44:17.355 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:17.355 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:17.355 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:17.358 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:17.358 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 3.0404ms
+2026-06-06 13:44:17.358 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:17.359 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 3.9051ms
+2026-06-06 13:44:22.556 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:22.557 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:22.557 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:22.651 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:44:22.652 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:22.652 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 94.8877ms
+2026-06-06 13:44:22.652 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:22.652 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 96.1171ms
+2026-06-06 13:44:24.027 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:24.028 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:24.028 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:24.032 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:24.033 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 4.7123ms
+2026-06-06 13:44:24.033 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:24.033 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 5.6655ms
+2026-06-06 13:44:36.858 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:36.858 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:36.858 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:36.866 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:44:36.867 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:36.867 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 8.9654ms
+2026-06-06 13:44:36.867 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:36.868 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 10.0621ms
+2026-06-06 13:44:37.970 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:37.971 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:37.971 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:37.974 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:37.974 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 3.3141ms
+2026-06-06 13:44:37.975 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:37.975 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 4.3796ms
+2026-06-06 13:44:38.569 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:38.570 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:38.570 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:38.572 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:38.573 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 2.5252ms
+2026-06-06 13:44:38.573 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:44:38.573 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 3.8481ms
+2026-06-06 13:44:59.362 +03:00 [INF] Request starting HTTP/1.1 DELETE http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:44:59.363 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.DeleteCustomer (Delivery-Management-System)'
+2026-06-06 13:44:59.378 +03:00 [INF] Route matched with {action = "DeleteCustomer", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Boolean]] DeleteCustomer(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:44:59.383 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:44:59.458 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[@p0='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+DELETE FROM [Customers]
+OUTPUT 1
+WHERE [Id] = @p0;
+2026-06-06 13:44:59.466 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:44:59.466 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.DeleteCustomer (Delivery-Management-System) in 88.5991ms
+2026-06-06 13:44:59.467 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.DeleteCustomer (Delivery-Management-System)'
+2026-06-06 13:44:59.467 +03:00 [INF] Request finished HTTP/1.1 DELETE http://localhost:5212/api/v1/customers/1 - 200 null application/json; charset=utf-8 104.2183ms
+2026-06-06 13:45:07.456 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 13:45:07.456 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:45:07.456 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:45:07.486 +03:00 [INF] Executed DbCommand (3ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 13:45:07.490 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 13:45:07.490 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 33.9096ms
+2026-06-06 13:45:07.491 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 13:45:07.491 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 34.4543ms
+2026-06-06 13:45:15.583 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - null null
+2026-06-06 13:45:15.583 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:45:15.584 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:45:15.589 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:45:15.590 +03:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-06-06 13:45:15.611 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 27.9505ms
+2026-06-06 13:45:15.612 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:45:15.612 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/1 - 404 null application/problem+json; charset=utf-8 28.7515ms
+2026-06-06 13:45:19.275 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/2 - null null
+2026-06-06 13:45:19.276 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:45:19.276 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:45:19.285 +03:00 [INF] Executed DbCommand (6ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:45:19.287 +03:00 [INF] Executing ObjectResult, writing value of type 'Microsoft.AspNetCore.Mvc.ProblemDetails'.
+2026-06-06 13:45:19.288 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 11.7038ms
+2026-06-06 13:45:19.288 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:45:19.289 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/2 - 404 null application/problem+json; charset=utf-8 13.2475ms
+2026-06-06 13:45:23.618 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/3 - null null
+2026-06-06 13:45:23.618 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:45:23.619 +03:00 [INF] Route matched with {action = "GetCustomerById", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[Delivery_Management_System.dto.CustomerResponse]] GetCustomerById(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 13:45:23.624 +03:00 [INF] Executed DbCommand (2ms) [Parameters=[@id='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [c].[Id], [c].[Address], [c].[Email], [c].[Name], [c].[Phone]
+FROM [Customers] AS [c]
+WHERE [c].[Id] = @id
+2026-06-06 13:45:23.625 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.CustomerResponse'.
+2026-06-06 13:45:23.625 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System) in 6.1907ms
+2026-06-06 13:45:23.625 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetCustomerById (Delivery-Management-System)'
+2026-06-06 13:45:23.625 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/3 - 200 null application/json; charset=utf-8 7.116ms
+2026-06-06 17:40:29.861 +03:00 [INF] Executed DbCommand (33ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-06-06 17:40:29.914 +03:00 [INF] Acquiring an exclusive lock for migration application. See https://aka.ms/efcore-docs-migrations-lock for more information if this takes too long.
+2026-06-06 17:40:29.952 +03:00 [INF] Executed DbCommand (35ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_getapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session', @LockMode = 'Exclusive';
+SELECT @result
+2026-06-06 17:40:30.044 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+IF OBJECT_ID(N'[__EFMigrationsHistory]') IS NULL
+BEGIN
+    CREATE TABLE [__EFMigrationsHistory] (
+        [MigrationId] nvarchar(150) NOT NULL,
+        [ProductVersion] nvarchar(32) NOT NULL,
+        CONSTRAINT [PK___EFMigrationsHistory] PRIMARY KEY ([MigrationId])
+    );
+END;
+2026-06-06 17:40:30.054 +03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT 1
+2026-06-06 17:40:30.055 +03:00 [INF] Executed DbCommand (0ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT OBJECT_ID(N'[__EFMigrationsHistory]');
+2026-06-06 17:40:30.080 +03:00 [INF] Executed DbCommand (23ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [MigrationId], [ProductVersion]
+FROM [__EFMigrationsHistory]
+ORDER BY [MigrationId];
+2026-06-06 17:40:30.093 +03:00 [INF] Applying migration '20260606144005_FixOrderNamed'.
+2026-06-06 17:40:30.145 +03:00 [INF] Executed DbCommand (19ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Deliveries] DROP CONSTRAINT [FK_Deliveries_SaleItems_OrderId];
+2026-06-06 17:40:30.156 +03:00 [INF] Executed DbCommand (11ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DROP TABLE [SaleItems];
+2026-06-06 17:40:30.166 +03:00 [INF] Executed DbCommand (10ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE TABLE [Orders] (
+    [Id] int NOT NULL IDENTITY,
+    [CustomerId] int NOT NULL,
+    [Address] nvarchar(max) NOT NULL,
+    [DistanceKm] float NOT NULL,
+    [Status] int NOT NULL,
+    [CreatedAt] datetime2 NOT NULL,
+    CONSTRAINT [PK_Orders] PRIMARY KEY ([Id]),
+    CONSTRAINT [FK_Orders_Customers_CustomerId] FOREIGN KEY ([CustomerId]) REFERENCES [Customers] ([Id]) ON DELETE CASCADE
+);
+2026-06-06 17:40:30.171 +03:00 [INF] Executed DbCommand (5ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+CREATE INDEX [IX_Orders_CustomerId] ON [Orders] ([CustomerId]);
+2026-06-06 17:40:30.176 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+ALTER TABLE [Deliveries] ADD CONSTRAINT [FK_Deliveries_Orders_OrderId] FOREIGN KEY ([OrderId]) REFERENCES [Orders] ([Id]) ON DELETE CASCADE;
+2026-06-06 17:40:30.183 +03:00 [INF] Executed DbCommand (7ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+INSERT INTO [__EFMigrationsHistory] ([MigrationId], [ProductVersion])
+VALUES (N'20260606144005_FixOrderNamed', N'10.0.8');
+2026-06-06 17:40:30.188 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+DECLARE @result int;
+EXEC @result = sp_releaseapplock @Resource = '__EFMigrationsLock', @LockOwner = 'Session';
+SELECT @result
+2026-06-06 17:40:51.842 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 17:40:52.756 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 17:40:53.171 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 17:40:53.334 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 17:40:53.431 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 17:40:53.455 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 17:40:53.455 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 17:40:53.456 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 17:40:53.504 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 17:40:53.504 +03:00 [INF] Hosting environment: Development
+2026-06-06 17:40:53.504 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 17:40:54.096 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 successfully announced in 594.4692 ms
+2026-06-06 17:40:54.102 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 17:40:54.133 +03:00 [INF] 1 servers were removed due to timeout
+2026-06-06 17:40:54.146 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 all the dispatchers started
+2026-06-06 17:40:58.506 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 17:40:59.091 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 580.7689ms
+2026-06-06 17:40:59.192 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 17:40:59.201 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 11.0108ms
+2026-06-06 17:40:59.722 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 17:41:00.050 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 327.8829ms
+2026-06-06 17:41:25.958 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/admin/v1/orders - null null
+2026-06-06 17:41:25.978 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 17:41:26.078 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System)'
+2026-06-06 17:41:26.141 +03:00 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller Delivery_Management_System.Controller.Admin.V1.Order.OrderController (Delivery-Management-System).
+2026-06-06 17:41:31.486 +03:00 [INF] Executed DbCommand (12ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [o].[Id], [o].[CustomerId], [o].[Address], [o].[Status], [o].[DistanceKm], [o].[CreatedAt]
+FROM [Orders] AS [o]
+2026-06-06 17:41:31.590 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.OrdersResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 17:41:31.618 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System) in 5464.4349ms
+2026-06-06 17:41:31.618 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System)'
+2026-06-06 17:41:31.641 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/admin/v1/orders - 200 null application/json; charset=utf-8 5682.7625ms
+2026-06-06 17:41:50.529 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/admin/v1/orders - application/json 132
+2026-06-06 17:41:50.534 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.CreateOrder (Delivery-Management-System)'
+2026-06-06 17:41:50.566 +03:00 [INF] Route matched with {action = "CreateOrder", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] CreateOrder(Delivery_Management_System.dto.CreateOrderdto) on controller Delivery_Management_System.Controller.Admin.V1.Order.OrderController (Delivery-Management-System).
+2026-06-06 17:41:51.213 +03:00 [INF] Executed DbCommand (59ms) [Parameters=[@p0='?' (Size = 4000), @p1='?' (DbType = DateTime2), @p2='?' (DbType = Int32), @p3='?' (DbType = Double), @p4='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [Orders] ([Address], [CreatedAt], [CustomerId], [DistanceKm], [Status])
+OUTPUT INSERTED.[Id]
+VALUES (@p0, @p1, @p2, @p3, @p4);
+2026-06-06 17:41:51.221 +03:00 [INF] Executing CreatedAtActionResult, writing value of type 'Delivery_Management_System.dto.OrdersResponse'.
+2026-06-06 17:41:51.282 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Order.OrderController.CreateOrder (Delivery-Management-System) in 716.166ms
+2026-06-06 17:41:51.282 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.CreateOrder (Delivery-Management-System)'
+2026-06-06 17:41:51.283 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/admin/v1/orders - 201 null application/json; charset=utf-8 753.638ms
+2026-06-06 17:41:56.507 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/admin/v1/orders - null null
+2026-06-06 17:41:56.514 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System)'
+2026-06-06 17:41:56.515 +03:00 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller Delivery_Management_System.Controller.Admin.V1.Order.OrderController (Delivery-Management-System).
+2026-06-06 17:41:56.730 +03:00 [INF] Executed DbCommand (4ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [o].[Id], [o].[CustomerId], [o].[Address], [o].[Status], [o].[DistanceKm], [o].[CreatedAt]
+FROM [Orders] AS [o]
+2026-06-06 17:41:56.749 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.OrdersResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 17:41:56.750 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System) in 235.1545ms
+2026-06-06 17:41:56.750 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System)'
+2026-06-06 17:41:56.750 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/admin/v1/orders - 200 null application/json; charset=utf-8 243.6785ms
+2026-06-06 17:42:00.267 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/admin/v1/orders - null null
+2026-06-06 17:42:00.268 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System)'
+2026-06-06 17:42:00.268 +03:00 [INF] Route matched with {action = "GetAllOrders", controller = "Order"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] GetAllOrders() on controller Delivery_Management_System.Controller.Admin.V1.Order.OrderController (Delivery-Management-System).
+2026-06-06 17:42:00.302 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.OrdersResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 17:42:00.302 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System) in 34.1553ms
+2026-06-06 17:42:00.303 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Order.OrderController.GetAllOrders (Delivery-Management-System)'
+2026-06-06 17:42:00.303 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/admin/v1/orders - 200 null application/json; charset=utf-8 36.0752ms
+2026-06-06 17:42:45.014 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 17:42:45.015 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 17:42:45.040 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 17:42:45.076 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 17:42:45.093 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 17:42:45.094 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 53.8534ms
+2026-06-06 17:42:45.094 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 17:42:45.094 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 80.6969ms
+2026-06-06 18:41:52.095 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 caught stopping signal...
+2026-06-06 18:41:52.098 +03:00 [INF] Application is shutting down...
+2026-06-06 18:41:52.642 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 caught stopped signal...
+2026-06-06 18:41:52.703 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 All dispatchers stopped
+2026-06-06 18:41:52.728 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 successfully reported itself as stopped in 17.9233 ms
+2026-06-06 18:41:52.729 +03:00 [INF] Server desktop-jt59vo4:2136:46522568 has been stopped in total 631.0836 ms
+2026-06-06 18:42:21.739 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 18:42:22.831 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 18:42:23.066 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 18:42:23.240 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 18:42:23.352 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 18:42:23.379 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 18:42:23.380 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 18:42:23.380 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 18:42:23.419 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 18:42:23.419 +03:00 [INF] Hosting environment: Development
+2026-06-06 18:42:23.419 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 18:42:23.482 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 18:42:23.757 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d successfully announced in 335.9752 ms
+2026-06-06 18:42:23.765 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 18:42:23.908 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d all the dispatchers started
+2026-06-06 18:42:23.930 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 448.0461ms
+2026-06-06 18:42:23.951 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 18:42:23.956 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 9.0072ms
+2026-06-06 18:42:24.588 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 18:42:24.948 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 359.3231ms
+2026-06-06 18:42:35.111 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/3/orders - null null
+2026-06-06 18:42:35.125 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 18:42:35.202 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetOrdersByCustomerId (Delivery-Management-System)'
+2026-06-06 18:42:35.260 +03:00 [INF] Route matched with {action = "GetOrdersByCustomerId", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.OrdersResponse]]] GetOrdersByCustomerId(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 18:42:40.508 +03:00 [INF] Executed DbCommand (27ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [o].[Id], [o].[Address], [o].[CreatedAt], [o].[CustomerId], [o].[DistanceKm], [o].[Status]
+FROM [Orders] AS [o]
+WHERE [o].[CustomerId] = @customerId
+2026-06-06 18:42:40.568 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.OrdersResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 18:42:40.686 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetOrdersByCustomerId (Delivery-Management-System) in 5410.0365ms
+2026-06-06 18:42:40.687 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetOrdersByCustomerId (Delivery-Management-System)'
+2026-06-06 18:42:40.721 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/3/orders - 200 null application/json; charset=utf-8 5609.6814ms
+2026-06-06 18:42:48.857 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers/5/orders - null null
+2026-06-06 18:42:48.869 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetOrdersByCustomerId (Delivery-Management-System)'
+2026-06-06 18:42:48.870 +03:00 [INF] Route matched with {action = "GetOrdersByCustomerId", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.OrdersResponse]]] GetOrdersByCustomerId(Int32) on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 18:42:48.998 +03:00 [INF] Executed DbCommand (8ms) [Parameters=[@customerId='?' (DbType = Int32)], CommandType='"Text"', CommandTimeout='30']
+SELECT [o].[Id], [o].[Address], [o].[CreatedAt], [o].[CustomerId], [o].[DistanceKm], [o].[Status]
+FROM [Orders] AS [o]
+WHERE [o].[CustomerId] = @customerId
+2026-06-06 18:42:49.359 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.OrdersResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 18:42:49.378 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetOrdersByCustomerId (Delivery-Management-System) in 507.1357ms
+2026-06-06 18:42:49.379 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetOrdersByCustomerId (Delivery-Management-System)'
+2026-06-06 18:42:49.380 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers/5/orders - 200 null application/json; charset=utf-8 522.7557ms
+2026-06-06 18:50:47.545 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 18:50:47.549 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 3.3703ms
+2026-06-06 18:50:47.798 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 18:50:47.799 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.9303ms
+2026-06-06 18:50:49.177 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 18:50:49.205 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 27.9648ms
+2026-06-06 18:51:13.728 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 18:51:13.729 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 1.3554ms
+2026-06-06 18:51:13.900 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 18:51:13.900 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.635ms
+2026-06-06 18:51:14.425 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 18:51:14.446 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 20.7962ms
+2026-06-06 18:51:18.801 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 18:51:18.803 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 2.3165ms
+2026-06-06 18:51:18.873 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 18:51:18.875 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 1.2007ms
+2026-06-06 18:51:19.129 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 18:51:19.142 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 12.9084ms
+2026-06-06 18:51:59.428 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 18:51:59.429 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 1.5431ms
+2026-06-06 18:51:59.516 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 18:51:59.516 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.4123ms
+2026-06-06 18:51:59.957 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 18:51:59.977 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 19.0923ms
+2026-06-06 18:53:31.323 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 18:53:31.324 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 1.142ms
+2026-06-06 18:53:31.395 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 18:53:31.396 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.7201ms
+2026-06-06 18:53:31.798 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 18:53:31.814 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 15.5155ms
+2026-06-06 19:00:12.011 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 19:00:12.016 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 5.2487ms
+2026-06-06 19:00:12.122 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 19:00:12.122 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.4303ms
+2026-06-06 19:00:12.834 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 19:00:12.856 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 21.4826ms
+2026-06-06 19:10:36.175 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d caught stopping signal...
+2026-06-06 19:10:36.207 +03:00 [INF] Application is shutting down...
+2026-06-06 19:10:36.786 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d All dispatchers stopped
+2026-06-06 19:10:36.818 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d caught stopped signal...
+2026-06-06 19:10:36.837 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d successfully reported itself as stopped in 39.4518 ms
+2026-06-06 19:10:36.837 +03:00 [INF] Server desktop-jt59vo4:20240:6fd8939d has been stopped in total 652.8433 ms
+2026-06-06 19:11:11.034 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 19:11:12.726 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 19:11:13.235 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 19:11:13.419 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 19:11:13.468 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 19:11:13.497 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 19:11:13.497 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 19:11:13.498 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 19:11:13.536 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 19:11:13.536 +03:00 [INF] Hosting environment: Production
+2026-06-06 19:11:13.536 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 19:11:13.880 +03:00 [INF] Server desktop-jt59vo4:10500:1f005c55 successfully announced in 343.278 ms
+2026-06-06 19:11:13.886 +03:00 [INF] Server desktop-jt59vo4:10500:1f005c55 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 19:11:13.909 +03:00 [INF] Server desktop-jt59vo4:10500:1f005c55 all the dispatchers started
+2026-06-06 19:12:00.204 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 19:12:00.298 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 19:12:00.404 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 404 null null 200.8368ms
+2026-06-06 19:12:00.412 +03:00 [INF] Request reached the end of the middleware pipeline without being handled by application code. Request path: GET http://localhost:5212/swagger/index.html, Response status code: 404
+2026-06-06 19:12:43.573 +03:00 [INF] Server desktop-jt59vo4:10500:1f005c55 caught stopping signal...
+2026-06-06 19:12:43.576 +03:00 [INF] Application is shutting down...
+2026-06-06 19:12:43.726 +03:00 [INF] Server desktop-jt59vo4:10500:1f005c55 All dispatchers stopped
+2026-06-06 19:12:43.746 +03:00 [INF] Server desktop-jt59vo4:10500:1f005c55 successfully reported itself as stopped in 16.2612 ms
+2026-06-06 19:12:43.747 +03:00 [INF] Server desktop-jt59vo4:10500:1f005c55 has been stopped in total 171.8015 ms
+2026-06-06 19:13:04.913 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 19:13:05.844 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 19:13:06.076 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 19:13:06.168 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 19:13:06.242 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 19:13:06.256 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 19:13:06.257 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 19:13:06.257 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 19:13:06.277 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 19:13:06.277 +03:00 [INF] Hosting environment: Development
+2026-06-06 19:13:06.277 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 19:13:06.540 +03:00 [INF] Server desktop-jt59vo4:14356:f61d7217 successfully announced in 262.7158 ms
+2026-06-06 19:13:06.546 +03:00 [INF] Server desktop-jt59vo4:14356:f61d7217 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 19:13:06.569 +03:00 [INF] Server desktop-jt59vo4:14356:f61d7217 all the dispatchers started
+2026-06-06 19:13:15.798 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 19:13:16.090 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 289.5255ms
+2026-06-06 19:13:16.124 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 19:13:16.130 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 7.3434ms
+2026-06-06 19:13:16.468 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 19:13:16.741 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 273.2728ms
+2026-06-06 21:54:53.125 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 21:54:55.188 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 21:54:55.542 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 21:54:55.707 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 21:54:55.834 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 21:54:55.862 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 21:54:55.862 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 21:54:55.863 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 21:54:55.899 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 21:54:55.899 +03:00 [INF] Hosting environment: Development
+2026-06-06 21:54:55.899 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 21:54:56.412 +03:00 [INF] Server desktop-jt59vo4:13400:bb74bad3 successfully announced in 512.278 ms
+2026-06-06 21:54:56.419 +03:00 [INF] Server desktop-jt59vo4:13400:bb74bad3 is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 21:54:56.458 +03:00 [INF] 1 servers were removed due to timeout
+2026-06-06 21:54:56.491 +03:00 [INF] Server desktop-jt59vo4:13400:bb74bad3 all the dispatchers started
+2026-06-06 21:55:15.876 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 21:55:16.203 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 326.7565ms
+2026-06-06 21:55:16.248 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 21:55:16.260 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 13.4749ms
+2026-06-06 21:55:16.593 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 21:55:16.939 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 345.9368ms
+2026-06-06 21:56:20.180 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 21:56:20.184 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 4.2836ms
+2026-06-06 21:56:20.276 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 21:56:20.277 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 0.7233ms
+2026-06-06 21:56:20.864 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 21:56:20.967 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 103.3788ms
+2026-06-06 21:56:51.835 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/index.html - null null
+2026-06-06 21:56:51.837 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/index.html - 200 null text/html;charset=utf-8 1.9019ms
+2026-06-06 21:56:51.978 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - null null
+2026-06-06 21:56:51.982 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/_framework/aspnetcore-browser-refresh.js - 200 14901 application/javascript; charset=utf-8 4.1453ms
+2026-06-06 21:56:52.614 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - null null
+2026-06-06 21:56:52.664 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/swagger/v1/swagger.json - 200 null application/json;charset=utf-8 49.4512ms
+2026-06-06 21:57:13.530 +03:00 [INF] Server desktop-jt59vo4:13400:bb74bad3 caught stopping signal...
+2026-06-06 21:57:13.532 +03:00 [INF] Application is shutting down...
+2026-06-06 21:57:13.761 +03:00 [INF] Server desktop-jt59vo4:13400:bb74bad3 All dispatchers stopped
+2026-06-06 21:57:13.773 +03:00 [INF] Server desktop-jt59vo4:13400:bb74bad3 successfully reported itself as stopped in 9.2155 ms
+2026-06-06 21:57:13.773 +03:00 [INF] Server desktop-jt59vo4:13400:bb74bad3 has been stopped in total 241.8814 ms
+2026-06-06 21:58:09.291 +03:00 [INF] Start installing Hangfire SQL objects...
+2026-06-06 21:58:20.374 +03:00 [INF] Hangfire SQL objects installed.
+2026-06-06 21:58:21.080 +03:00 [INF] User profile is available. Using 'C:\Users\user\AppData\Local\ASP.NET\DataProtection-Keys' as key repository and Windows DPAPI to encrypt keys at rest.
+2026-06-06 21:58:21.378 +03:00 [WRN] The WebRootPath was not found: C:\Users\user\Delivery-Management-System\wwwroot. Static files may be unavailable.
+2026-06-06 21:58:21.593 +03:00 [INF] Now listening on: http://localhost:5212
+2026-06-06 21:58:21.642 +03:00 [INF] Starting Hangfire Server using job storage: 'SQL Server: .@Delivery-Management-System'
+2026-06-06 21:58:21.643 +03:00 [INF] Using the following options for SQL Server job storage: Queue poll interval: 00:00:00.
+2026-06-06 21:58:21.643 +03:00 [INF] Using the following options for Hangfire Server:
+    Worker count: 20
+    Listening queues: 'default'
+    Shutdown timeout: 00:00:15
+    Schedule polling interval: 00:00:15
+2026-06-06 21:58:21.707 +03:00 [INF] Application started. Press Ctrl+C to shut down.
+2026-06-06 21:58:21.707 +03:00 [INF] Hosting environment: Development
+2026-06-06 21:58:21.707 +03:00 [INF] Content root path: C:\Users\user\Delivery-Management-System
+2026-06-06 21:58:22.372 +03:00 [INF] Server desktop-jt59vo4:10716:ca35511f successfully announced in 666.6432 ms
+2026-06-06 21:58:22.384 +03:00 [INF] Server desktop-jt59vo4:10716:ca35511f is starting the registered dispatchers: ServerWatchdog, ServerJobCancellationWatcher, SqlServerHeartbeatProcess, ExpirationManager, CountersAggregator, Worker, DelayedJobScheduler, RecurringJobScheduler...
+2026-06-06 21:58:22.548 +03:00 [INF] Server desktop-jt59vo4:10716:ca35511f all the dispatchers started
+2026-06-06 21:58:47.340 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 21:58:47.709 +03:00 [WRN] Failed to determine the https port for redirect.
+2026-06-06 21:58:48.240 +03:00 [INF] Authorization failed. These requirements were not met:
+DenyAnonymousAuthorizationRequirement: Requires an authenticated user.
+2026-06-06 21:58:48.257 +03:00 [INF] AuthenticationScheme: Bearer was challenged.
+2026-06-06 21:58:48.269 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 401 0 null 963.0059ms
+2026-06-06 22:03:41.690 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/auth/register - application/json 87
+2026-06-06 22:03:41.714 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Register (Delivery-Management-System)'
+2026-06-06 22:03:41.787 +03:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Delivery_Management_System.dto.RegisterDto) on controller Delivery_Management_System.Controller.Admin.V1.Auth.AuthController (Delivery-Management-System).
+2026-06-06 22:03:46.440 +03:00 [INF] Executed DbCommand (49ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-06-06 22:03:46.744 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-06-06 22:03:47.244 +03:00 [INF] Executed DbCommand (16ms) [Parameters=[@p0='?' (Size = 450), @p1='?' (DbType = Int32), @p2='?' (Size = 4000), @p3='?' (Size = 256), @p4='?' (DbType = Boolean), @p5='?' (DbType = Boolean), @p6='?' (DbType = DateTimeOffset), @p7='?' (Size = 256), @p8='?' (Size = 256), @p9='?' (Size = 4000), @p10='?' (Size = 4000), @p11='?' (DbType = Boolean), @p12='?' (Size = 4000), @p13='?' (DbType = Boolean), @p14='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SET IMPLICIT_TRANSACTIONS OFF;
+SET NOCOUNT ON;
+INSERT INTO [AspNetUsers] ([Id], [AccessFailedCount], [ConcurrencyStamp], [Email], [EmailConfirmed], [LockoutEnabled], [LockoutEnd], [NormalizedEmail], [NormalizedUserName], [PasswordHash], [PhoneNumber], [PhoneNumberConfirmed], [SecurityStamp], [TwoFactorEnabled], [UserName])
+VALUES (@p0, @p1, @p2, @p3, @p4, @p5, @p6, @p7, @p8, @p9, @p10, @p11, @p12, @p13, @p14);
+2026-06-06 22:03:47.288 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.AuthResponseDto'.
+2026-06-06 22:03:47.315 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Register (Delivery-Management-System) in 5516.8387ms
+2026-06-06 22:03:47.316 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Register (Delivery-Management-System)'
+2026-06-06 22:03:47.336 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/auth/register - 200 null application/json; charset=utf-8 5647.4287ms
+2026-06-06 22:04:00.622 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/auth/register - application/json 87
+2026-06-06 22:04:00.635 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Register (Delivery-Management-System)'
+2026-06-06 22:04:00.636 +03:00 [INF] Route matched with {action = "Register", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Register(Delivery_Management_System.dto.RegisterDto) on controller Delivery_Management_System.Controller.Admin.V1.Auth.AuthController (Delivery-Management-System).
+2026-06-06 22:04:00.899 +03:00 [INF] Executed DbCommand (47ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-06-06 22:04:00.920 +03:00 [INF] Executing BadRequestObjectResult, writing value of type 'Delivery_Management_System.dto.AuthResponseDto'.
+2026-06-06 22:04:00.922 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Register (Delivery-Management-System) in 285.4034ms
+2026-06-06 22:04:00.922 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Register (Delivery-Management-System)'
+2026-06-06 22:04:00.923 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/auth/register - 400 null application/json; charset=utf-8 300.8914ms
+2026-06-06 22:04:07.998 +03:00 [INF] Request starting HTTP/1.1 POST http://localhost:5212/api/v1/auth/login - application/json 87
+2026-06-06 22:04:07.998 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Login (Delivery-Management-System)'
+2026-06-06 22:04:08.022 +03:00 [INF] Route matched with {action = "Login", controller = "Auth"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.IActionResult] Login(Delivery_Management_System.dto.LoginDto) on controller Delivery_Management_System.Controller.Admin.V1.Auth.AuthController (Delivery-Management-System).
+2026-06-06 22:04:08.108 +03:00 [INF] Executed DbCommand (1ms) [Parameters=[@normalizedUserName='?' (Size = 256)], CommandType='"Text"', CommandTimeout='30']
+SELECT TOP(1) [a].[Id], [a].[AccessFailedCount], [a].[ConcurrencyStamp], [a].[Email], [a].[EmailConfirmed], [a].[LockoutEnabled], [a].[LockoutEnd], [a].[NormalizedEmail], [a].[NormalizedUserName], [a].[PasswordHash], [a].[PhoneNumber], [a].[PhoneNumberConfirmed], [a].[SecurityStamp], [a].[TwoFactorEnabled], [a].[UserName]
+FROM [AspNetUsers] AS [a]
+WHERE [a].[NormalizedUserName] = @normalizedUserName
+2026-06-06 22:04:08.599 +03:00 [INF] Executing OkObjectResult, writing value of type 'Delivery_Management_System.dto.AuthResponseDto'.
+2026-06-06 22:04:08.599 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Login (Delivery-Management-System) in 576.913ms
+2026-06-06 22:04:08.600 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Auth.AuthController.Login (Delivery-Management-System)'
+2026-06-06 22:04:08.600 +03:00 [INF] Request finished HTTP/1.1 POST http://localhost:5212/api/v1/auth/login - 200 null application/json; charset=utf-8 602.5865ms
+2026-06-06 22:04:23.577 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 22:04:23.720 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 22:04:23.739 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 22:04:38.517 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 14778.6015ms
+2026-06-06 22:04:38.519 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 22:04:38.532 +03:00 [ERR] An unhandled exception has occurred while executing the request.
+System.AggregateException: One or more errors occurred. (The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s). ConnectTimeout, command=HMGET, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Idle, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 1, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: DESKTOP-JT59VO4(SE.Redis-v2.7.27.49176), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), POOL: (Threads=7,QueuedItems=0,CompletedItems=29064,Timers=8), v: 2.7.27.49176 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts))
+ ---> StackExchange.Redis.RedisConnectionException: The message timed out in the backlog attempting to send because no connection became available (5000ms) - Last Connection Exception: It was not possible to connect to the redis server(s). ConnectTimeout, command=HMGET, timeout: 5000, inst: 0, qu: 0, qs: 0, aw: False, bw: CheckingForTimeout, rs: NotStarted, ws: Idle, in: 0, last-in: 0, cur-in: 0, sync-ops: 0, async-ops: 1, serverEndpoint: localhost:6379, conn-sec: n/a, aoc: 0, mc: 1/1/0, mgr: 10 of 10 available, clientName: DESKTOP-JT59VO4(SE.Redis-v2.7.27.49176), IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=1,Free=32766,Min=8,Max=32767), POOL: (Threads=7,QueuedItems=0,CompletedItems=29064,Timers=8), v: 2.7.27.49176 (Please take a look at this article for some common client-side issues that can cause timeouts: https://stackexchange.github.io/StackExchange.Redis/Timeouts)
+ ---> StackExchange.Redis.RedisConnectionException: It was not possible to connect to the redis server(s). ConnectTimeout
+   --- End of inner exception stack trace ---
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAndRefreshAsync(String key, Boolean getData, CancellationToken token)
+   at Microsoft.Extensions.Caching.StackExchangeRedis.RedisCache.GetAsync(String key, CancellationToken token)
+   at Microsoft.Extensions.Caching.Distributed.DistributedCacheExtensions.GetStringAsync(IDistributedCache cache, String key, CancellationToken token)
+   at MovieRatingAPI.Services.RedisCacheService.GetData[T](String key) in C:\Users\user\Delivery-Management-System\Service\RedisCacheService.cs:line 26
+   --- End of inner exception stack trace ---
+   at System.Threading.Tasks.Task.ThrowIfExceptional(Boolean includeTaskCanceledExceptions)
+   at System.Threading.Tasks.Task`1.GetResultCore(Boolean waitCompletionNotification)
+   at Delivery_Management_System.Repository.Admin.V1.Customer.CustomerRepository.GetAllCustomersAsync[T]() in C:\Users\user\Delivery-Management-System\Repository\Admin\V1\Customer\CustomerRepository.cs:line 34
+   at Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers() in C:\Users\user\Delivery-Management-System\Controller\Admin\V1\Customer\CustomerController.cs:line 37
+   at lambda_method207(Closure, Object)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ActionMethodExecutor.AwaitableObjectResultExecutor.Execute(ActionContext actionContext, IActionResultTypeMapper mapper, ObjectMethodExecutor executor, Object controller, Object[] arguments)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeActionMethodAsync>g__Awaited|12_0(ControllerActionInvoker invoker, ValueTask`1 actionResultValueTask)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.<InvokeNextActionFilterAsync>g__Awaited|10_0(ControllerActionInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Rethrow(ActionExecutedContextSealed context)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.Next(State& next, Scope& scope, Object& state, Boolean& isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ControllerActionInvoker.InvokeInnerFilterAsync()
+--- End of stack trace from previous location ---
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeFilterPipelineAsync>g__Awaited|20_0(ResourceInvoker invoker, Task lastTask, State next, Scope scope, Object state, Boolean isCompleted)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Mvc.Infrastructure.ResourceInvoker.<InvokeAsync>g__Logged|17_1(ResourceInvoker invoker)
+   at Microsoft.AspNetCore.Routing.EndpointMiddleware.<Invoke>g__AwaitRequestTask|7_0(Endpoint endpoint, Task requestTask, ILogger logger)
+   at Microsoft.AspNetCore.Authorization.AuthorizationMiddleware.Invoke(HttpContext context)
+   at Microsoft.AspNetCore.Authentication.AuthenticationMiddleware.Invoke(HttpContext context)
+   at Swashbuckle.AspNetCore.SwaggerUI.SwaggerUIMiddleware.Invoke(HttpContext httpContext)
+   at Swashbuckle.AspNetCore.Swagger.SwaggerMiddleware.Invoke(HttpContext httpContext, ISwaggerProvider swaggerProvider)
+   at Microsoft.AspNetCore.Diagnostics.DeveloperExceptionPageMiddlewareImpl.Invoke(HttpContext context)
+2026-06-06 22:04:38.853 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 500 null text/plain; charset=utf-8 15276.7912ms
+2026-06-06 22:06:20.599 +03:00 [INF] Request starting HTTP/1.1 GET http://localhost:5212/api/v1/customers - null null
+2026-06-06 22:06:20.678 +03:00 [INF] Executing endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 22:06:20.690 +03:00 [INF] Route matched with {action = "GetAllCustomers", controller = "Customer"}. Executing controller action with signature System.Threading.Tasks.Task`1[Microsoft.AspNetCore.Mvc.ActionResult`1[System.Collections.Generic.IEnumerable`1[Delivery_Management_System.dto.CustomerResponse]]] GetAllCustomers() on controller Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController (Delivery-Management-System).
+2026-06-06 22:06:21.153 +03:00 [INF] Executed DbCommand (44ms) [Parameters=[], CommandType='"Text"', CommandTimeout='30']
+SELECT [c].[Id], [c].[Name], [c].[Email], [c].[Phone], [c].[Address]
+FROM [Customers] AS [c]
+2026-06-06 22:06:21.255 +03:00 [INF] Executing OkObjectResult, writing value of type 'System.Collections.Generic.List`1[[Delivery_Management_System.dto.CustomerResponse, Delivery-Management-System, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]'.
+2026-06-06 22:06:21.432 +03:00 [INF] Executed action Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System) in 740.5448ms
+2026-06-06 22:06:21.433 +03:00 [INF] Executed endpoint 'Delivery_Management_System.Controller.Admin.V1.Customer.CustomerController.GetAllCustomers (Delivery-Management-System)'
+2026-06-06 22:06:21.436 +03:00 [INF] Request finished HTTP/1.1 GET http://localhost:5212/api/v1/customers - 200 null application/json; charset=utf-8 840.1264ms
+2026-06-06 22:18:15.339 +03:00 [INF] Server desktop-jt59vo4:10716:ca35511f caught stopping signal...
+2026-06-06 22:18:15.383 +03:00 [INF] Application is shutting down...
+2026-06-06 22:18:15.617 +03:00 [INF] Server desktop-jt59vo4:10716:ca35511f All dispatchers stopped
+2026-06-06 22:18:15.671 +03:00 [INF] Server desktop-jt59vo4:10716:ca35511f successfully reported itself as stopped in 45.4888 ms
+2026-06-06 22:18:15.671 +03:00 [INF] Server desktop-jt59vo4:10716:ca35511f has been stopped in total 304.712 ms
